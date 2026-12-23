@@ -18,7 +18,7 @@ This repository only describes the connector. The server runs at Pull Schema; th
 
 **Claude** (claude.ai or Claude Desktop): Settings → Connectors → Add custom connector, name it `Pull Schema` and paste `https://pullschema.com/mcp`. Sign in to Pull Schema when asked and approve access.
 
-**ChatGPT**: add Pull Schema as an MCP connector in developer mode with the same URL and sign in with OAuth.
+**ChatGPT** (chatgpt.com): Plugins → Add → Add custom MCP server, name it `Pull Schema` and paste `https://pullschema.com/mcp`. Sign in to Pull Schema when asked and approve access.
 
 **Other MCP clients** (Claude Code, Cursor, VS Code and others that support remote servers): point them at `https://pullschema.com/mcp`; the client discovers the OAuth endpoints on its own.
 
